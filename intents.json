@@ -1,0 +1,44 @@
+{
+  "intents": [
+    {
+      "tag": "greet",
+      "patterns": ["hello", "hi", "hey", "good morning", "good evening"],
+      "responses": ["Hello! How can I assist you today?", "Hi there! What can I do for you?", "Hey! How’s your day going?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you later", "quit"],
+      "responses": ["Goodbye!", "See you later!", "Take care!"]
+    },
+    {
+      "tag": "weather_query",
+      "patterns": ["what's the weather", "weather in London", "how is the weather today", "forecast", "temperature in Mumbai"],
+      "responses": ["Checking the weather for you...", "Here’s the latest weather update."]
+    },
+    {
+      "tag": "news_query",
+      "patterns": ["give me the news", "what's happening", "latest headlines", "sports news", "technology updates"],
+      "responses": ["Here’s what’s in the news today...", "Let me pull the latest headlines for you."]
+    },
+    {
+      "tag": "time_query",
+      "patterns": ["what time is it", "current time", "tell me the time", "time in New York"],
+      "responses": ["Here’s the current time.", "Let me check the clock..."]
+    },
+    {
+      "tag": "joke_query",
+      "patterns": ["tell me a joke", "make me laugh", "say something funny"],
+      "responses": ["Here’s a joke for you...", "Let me think of something funny!"]
+    },
+    {
+      "tag": "calculate",
+      "patterns": ["what is 2 plus 2", "solve 25*6", "calculate 100 divided by 5"],
+      "responses": ["Here’s the result of your calculation.", "I did the math for you!"]
+    },
+    {
+      "tag": "smalltalk",
+      "patterns": ["who are you", "what can you do", "how are you", "tell me about yourself"],
+      "responses": ["I’m your AI assistant!", "I can help you with weather, news, jokes, and more."]
+    }
+  ]
+}
